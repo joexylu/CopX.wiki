@@ -1,5 +1,5 @@
 # MVP List
-CopX, a StockX Clone, is an online sneaker resale marketplace that allow users to buy and sell rare sneakers.
+CopX, a StockX Clone, is an online sneaker resale marketplace that allows users to buy and sell rare sneakers.
 
 ### 1. Product listings
 * Show all sneakers on the index page.
