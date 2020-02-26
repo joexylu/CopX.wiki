@@ -36,3 +36,10 @@
 | id          | int       | not null, unique, primary key |
 | sneaker_id  | int       | not null                      |
 | user_id     |           | not null                      |
+
+## Follower
+| Column name | Data type | details                       |
+|-------------|-----------|-------------------------------|
+| id          | int       | not null, unique, primary key |
+| follower_id | int       | not null                      |
+| sneaker_id  | int       | not null                      |
