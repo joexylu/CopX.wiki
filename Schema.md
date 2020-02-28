@@ -8,11 +8,13 @@
 | username        | str       | not null, unique      |
 | password_digest | str       | not null              |
 | session_token   | str       | not null, unique      |
+| created_at   | datetime       | not null     |
+| updated_at   | datetime       | not null     |
 
 ## Sneakers
 | Column name  | data type | details          |
 |--------------|-----------|------------------|
-| id           | int       | not null, unique |
+| id           | int       | not null, primary key |
 | name         | str       | not null, unique |
 | ticker       | str       | not null, unique |
 | style        | str       | not null, unique |
@@ -21,25 +23,42 @@
 | release_date | date      | not null         |
 | brand        | str       | not null         |
 | description  | str       |                  |
+| created_at   | datetime  | not null     |
+| updated_at   | datetime  | not null     |
 
 ## Item_listing
 | Column Name | data type | details          |
 |-------------|-----------|------------------|
-| id          | int       | not null, unique |
-| sneaker_id  | int       | not null, unique |
+| id          | int       | not null, primary key |
+| sneaker_id  | int       | not null, foreign key |
 | price       | int       | not null         |
 | size        | float     | not null         |
+| created_at   | datetime       | not null     |
+| updated_at   | datetime       | not null     |
 
 ## Shopping_Cart
 | Column name | data type | details                       |
 |-------------|-----------|-------------------------------|
-| id          | int       | not null, unique, primary key |
-| sneaker_id  | int       | not null                      |
-| user_id     |           | not null                      |
+| id          | int       | not null, primary key |
+| status  | string        | not null              |
+| user_id     | int       | not null, foreign key         |
+| created_at   | datetime       | not null     |
+| updated_at   | datetime       | not null     |
+
+## Cart_items
+| Column name | data type | details                       |
+|-------------|-----------|-------------------------------|
+| id          | int       | not null, primary key |
+| cart_id  | int       | not null, foreign key         |
+| item_id     | int          | not null, foreign key         |
+| created_at   | datetime       | not null     |
+| updated_at   | datetime       | not null     |
 
 ## Follower
 | Column name | Data type | details                       |
 |-------------|-----------|-------------------------------|
-| id          | int       | not null, unique, primary key |
-| follower_id | int       | not null                      |
-| sneaker_id  | int       | not null                      |
+| id          | int       | not null, primary key |
+| follower_id | int       | not null, foreign key         |
+| sneaker_id  | int       | not null, foreign key         |
+| created_at   | datetime       | not null     |
+| updated_at   | datetime       | not null     |
