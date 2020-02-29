@@ -8,8 +8,8 @@
         ticker: "YB350V2-RTH",
         style: "FX9033",
         colorway: "EARTH/EARTH/EARTH",
-        retail_price: 220,
-        release_date: 02/22/2020,
+        retailPrice: 220,
+        releaseDate: 02/22/2020,
         brand: "adidas"
         description: ""
       },
@@ -19,8 +19,8 @@
         ticker: "AJ11-PO19",
         style: "378037-061",
         colorway: "BLACK/WHITE-VARSITY RED",
-        retail_price: 220,
-        release_date: 12/14/2019,
+        retailPrice: 220,
+        releaseDate: 12/14/2019,
         brand: "nike"
         description: "Jordan Brand brings back a monument of Jordan hype with the Air Jordan 11 Retro Playoffs Bred, now available on StockX. These sneakers represent MJ’s comeback from retirement to win his fourth title with the Chicago Bulls and the 1996 Finals MVP. This is the fourth time this colorway has been retroed since it’s original debut."
       },
@@ -30,8 +30,8 @@
         ticker: "SBDNKL-RGTD",
         style: "BQ6832-001",
         colorway: "BLACK/BLACK-ORANGE FLASH",
-        retail_price: 100,
-        release_date: 12/28/2019,
+        retailPrice: 100,
+        releaseDate: 12/28/2019,
         brand: "nike"
         description: ""
       }
@@ -41,44 +41,53 @@
         id: 11,
         username: "Jordan James",
         emails: "jordanjames123@gmail.com",
-        password_digest: "kfasdlj23412jksdjfa",
-        session_token: "itkkdi1992"        
+        passwordDigest: "kfasdlj23412jksdjfa",
+        sessionSoken: "itkkdi1992"        
       }
     },
-    Item_listing: {
+    itemListing: {
       1: {
       	id: 1,
-        sneaker_id: 1,
+        sneakerId: 1,
         price: 300,
         size: 7.5
       },
       8: {
         id: 8,
-        sneaker_id: 2,
+        sneakerId: 2,
         price: 290,
         size: 9.5
       },
       10: {
         id: 10,
-        sneaker_id: 3,
+        sneakerId: 3,
         price: 500,
         size: 6.5
       }
     },
-    Shopping_Cart: {
+    shoppingCart: {
       1: {
         id: 1,
-        sneaker_id: 2,
-        user_id: 11        
+        sneakerId: 2,
+        userId: 11        
       }
     },
-    Follower: {
+    follower: {
       1: {
         id: 1,
-        sneaker_id: 2,
-        follower_id: 11        
+        sneakerId: 2,
+        followerId: 11        
       }
     }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    session: ["Incorrect email or password"]
+  },
+  session: { 
+    id: 1 
   }
 }
 ```
