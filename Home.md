@@ -4,3 +4,4 @@ Welcome to the CopX wiki!
 * [MVP List](https://github.com/joexylu/CopX/wiki/mvp-list)
 * [Schema](https://github.com/joexylu/CopX/wiki/schema)
 * [Sample State](https://github.com/joexylu/CopX/wiki/Sample-State)
+* [Frontend Routes](https://github.com/joexylu/CopX/wiki/Frontend-Routes)
