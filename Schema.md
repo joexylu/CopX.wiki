@@ -10,6 +10,9 @@
 | `session_token`   | str       | not null, unique      |
 | `created_at`   | datetime       | not null     |
 | `updated_at`   | datetime       | not null     |
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* association: `has_one :shopping_Cart` , `has_many :followings`
 
 ## sneakers
 | column name  | data type | details          |
@@ -25,6 +28,8 @@
 | `description`  | str       |                  |
 | `created_at`   | datetime  | not null     |
 | `updated_at`   | datetime  | not null     |
+* index on `ticker, unique: true`
+* associations: `belongs_to :item_listing`, `has_many :followers`
 
 ## item_listing
 | column Name | data type | details          |
@@ -35,6 +40,7 @@
 | `size`        | float     | not null         |
 | `created_at`   | datetime       | not null     |
 | `updated_at`   | datetime       | not null     |
+* associations: `belongs_to :cart` , `has_many :sneakers`
 
 ## shopping_Cart
 | column name | data type | details                       |
@@ -44,6 +50,7 @@
 | `user_id`     | int       | not null, foreign key         |
 | `created_at`   | datetime       | not null     |
 | `updated_at`   | datetime       | not null     |
+* association: `belongs_to user`, `has_one :listing_item`
 
 ## cart_items
 | column name | data type | details                       |
@@ -53,6 +60,7 @@
 | `item_id`     | int          | not null, foreign key         |
 | `created_at`   | datetime       | not null     |
 | `updated_at`   | datetime       | not null     |
+* association: `belongs_to :cart`, `has_one :item`
 
 ## follower
 | column name | Data type | details                       |
@@ -62,3 +70,4 @@
 | `sneaker_id`  | int       | not null, foreign key         |
 | `created_at`  | datetime       | not null     |
 | `updated_at`   | datetime       | not null     |
+* association: `belongs_to :user`, `belongs_to :sneaker`
