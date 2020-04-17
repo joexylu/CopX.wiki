@@ -11,14 +11,14 @@ CopX, a StockX Clone, is an online sneaker resale marketplace that allows users 
 * Direct to an item show page after clicking and show different sizes and prices. 
 ### 4. Follow sneakers(1 day)
 * Allow user to follow liked sneakers
-### 5. Shopping Cart (2 days)
-* Able to add items into user's cart
-* Able to remove items from user's cart
+* Allow unfollow
+### 5. Buy Sneaker (2 days)
+* Able to add items into user's page
 * Able to checkout
-### 6. Search for sneakers (2 days)
+### 6. Production README
+### 7. Search for sneakers (Bonus)
 * Allow everyone search sneakers in the index page
 * Redirect to sneaker's show page
-### 7. Production README 
 ### 8. Show previous sells in the line chart in the sneaker show page (Bonus)
 * User can see the selling history in the * sneaker show page
 * History data in a graph
